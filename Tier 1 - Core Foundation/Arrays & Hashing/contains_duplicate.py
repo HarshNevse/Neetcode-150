@@ -1,1 +1,12 @@
+class Solution:
+    def hasDuplicate(self, nums: List[int]) -> bool:
+        seen  = set()
+        for i in nums:
+            if i in seen:
+                return True
+            else:
+                seen.add(i)
+        return False
 
+# Time and space complexity is O(n)
+# Hashset is a good approach here.
