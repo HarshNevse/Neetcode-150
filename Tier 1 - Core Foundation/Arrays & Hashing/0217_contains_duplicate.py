@@ -1,11 +1,12 @@
 # Contains Duplicate (LeetCode 217, Easy)
 # https://leetcode.com/problems/contains-duplicate/
 # Pattern: Arrays and hashing
-# What gave it away: a set easily lets you view value seen before in o(n) time
+# What gave it away: again submitting
 # Time O(n), space O(n)
 #
 # History
 #   2026-12-23  solved in 1 min
+#   2026-12-23  extra practice, 1 min
 
 from typing import List, Optional
 
