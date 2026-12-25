@@ -2,7 +2,7 @@
 # https://leetcode.com/problems/group-anagrams/
 # Pattern: Arrays and hashing
 # What gave it away: basically, i needed a standard way to group anagrams, the thing anagrams have common with each other is the frequency of their characters. if we group each word keyed by the frequency of the alphabets, we'd end up with a words list grouped by anagrams - dict{(tuple): [strs]}.
-# Time O(n * k), space O(n)
+# Time O(n * k), space O(n * k)
 #
 # History
 #   2026-12-25  solved in 4 min
