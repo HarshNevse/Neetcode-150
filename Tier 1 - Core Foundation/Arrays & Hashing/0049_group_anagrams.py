@@ -6,21 +6,20 @@
 #
 # History
 #   2026-12-25  solved in 4 min
+#   2026-12-26  redo 1 passed in 4 min
 
 from typing import List, Optional
 
 
 class Solution:
     def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
-
-        master_result = {}
+        master_dict = defaultdict(list)
 
         for word in strs:
-            freq = [0 for i in range(27)]
-            for ch in word:
-                freq[ord(ch)-ord('a')] += 1
+            freq_map = [0 for i in range(26)]
+            for char in word:
+                freq_map[ord(char) - ord('a')] += 1
 
-            master_result[tuple(freq)] = master_result.get(tuple(freq), [])
-            master_result[tuple(freq)].append(word)
+            master_dict[tuple(freq_map)].append(word)
 
-        return list(master_result.values())
+        return list(master_dict.values())
